@@ -93,18 +93,18 @@ stages:
       size: 6091
     - path: src/models/train_model.py
       hash: md5
-      md5: 14c509c99c32d6e41c77f7ea1c63b291
-      size: 14834
+      md5: 6a9ffd5ed439ae8d4252f5d27c6366de
+      size: 14835
     outs:
     - path: models/best_model.pth
       hash: md5
-      md5: 01d3188778bb4f683b689e9315027388
+      md5: 25bd11123fe5fd80b51608d080154489
       size: 532386
     - path: models/checkpoint/
       hash: md5
-      md5: 27b27e2a3aa7f3f8758601d83e2dd7c3.dir
-      size: 3199644
-      nfiles: 6
+      md5: a8b81bdcafe7f0892fe4979c133fec84.dir
+      size: 4265680
+      nfiles: 8
   split_data:
     cmd: python src/data/split_data.py data/interim/features.parquet data/interim/train.parquet
       data/interim/val.parquet data/interim/test.parquet --train_ratio 0.7 --val_ratio

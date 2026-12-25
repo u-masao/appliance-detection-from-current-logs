@@ -1,4 +1,6 @@
 [core]
-    remote = storage
+    remote = local_storage
 ['remote "storage"']
     url = /content/drive/MyDrive/dataset/appliance-detection-from-current-logs/dvc/
+['remote "local_storage"']
+    url = /home/masao/dvc_storage/appliance-detection-from-current-logs
